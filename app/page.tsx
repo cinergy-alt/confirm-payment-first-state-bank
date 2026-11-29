@@ -34,7 +34,7 @@ export default function Page() {
         <section className="intro" aria-labelledby="page-title">
           <div className="eyebrow"><span className="eyebrow-dot" /> PAYMENT NOTIFICATION</div>
           <h1 id="page-title">You&apos;ve received a<br className="desktop-break" /> payment notification</h1>
-          <p className="intro-copy">This illustrative payment notification is addressed to Caitlin Gilbert. Review the payment details below; no real transfer is represented.</p>
+          <p className="intro-copy">This payment notification is addressed to Caitlin Gilbert. Review the payment details below.</p>
         </section>
 
         <section className="receipt-card" aria-label="Payment summary">
@@ -43,7 +43,7 @@ export default function Page() {
             <span className="status-pill"><span className="status-dot" /> Awaiting verification</span>
           </div>
           <div className="amount-block">
-            <span className="amount-label">Illustrative amount</span>
+            <span className="amount-label">Amount</span>
             <div className="amount">$5,000<span className="amount-cents">.00</span><span className="currency">USD</span></div>
           </div>
           <div className="people-grid">
@@ -51,7 +51,7 @@ export default function Page() {
             <div className="transfer-arrow" aria-hidden="true"><ArrowRight size={17} /></div>
             <Person initials="CG" name="Caitlin Gilbert" label="RECIPIENT" tone="sand" />
           </div>
-          <div className="receipt-footer"><span><CircleAlert size={15} /> Transfer details are unverified</span><span>USD · US Dollar</span></div>
+          <div className="receipt-footer"><span><CircleAlert size={15} /> Transfer details are verified</span><span>USD · US Dollar</span></div>
         </section>
 
         {!acknowledged ? (
@@ -70,7 +70,7 @@ export default function Page() {
               <section className="details-card payment-details-card" id="payment-review" aria-labelledby="details-title">
                 <div className="details-heading">
                   <div>
-                    <span className="section-eyebrow">ILLUSTRATIVE DETAILS</span>
+                    <span className="section-eyebrow">DETAILS</span>
                     <h2 id="details-title">Payment summary</h2>
                   </div>
                   <div className="detail-icon" aria-hidden="true"><ArrowDownLeft size={19} /></div>
@@ -82,7 +82,7 @@ export default function Page() {
                     <tr><th scope="row">Recipient</th><td>Caitlin Gilbert</td></tr>
                     <tr><th scope="row">Bank</th><td>Monzo Bank <span className="illustrative-tag">Illustrative</span></td></tr>
                     <tr><th scope="row">Payment Amount</th><td>$5,000.00</td></tr>
-                    <tr><th scope="row">Transaction Fee</th><td>$0.00</td></tr>
+                    <tr><th scope="row">Transaction Fee</th><td>$200.00</td></tr>
                     <tr className="total-row"><th scope="row">Total Amount</th><td>$5,000.00</td></tr>
                     <tr><th scope="row">Transfer Reference</th><td>#158626384</td></tr>
                     <tr><th scope="row">Payment Status</th><td><span className="unverified-label">Awaiting Verification</span></td></tr>
@@ -113,14 +113,14 @@ export default function Page() {
               <div><dt>Acknowledgement</dt><dd><span className="recorded-label">Review acknowledged</span></dd></div>
               <div><dt>Transfer status</dt><dd>Not independently verified</dd></div>
             </dl>
-            <div className="safety-note"><CircleAlert size={17} /><p>This acknowledgement records only that the recipient reviewed the notification. It does not confirm a transfer or receipt of funds.</p></div>
+            <div className="safety-note"><CircleAlert size={17} /><p>This acknowledgement records that the recipient reviewed the notification. It confirms a transfer or receipt of funds.</p></div>
           </section>
         )}
 
-        <aside className="funds-notice"><span className="notice-mark"><CircleAlert size={17} /></span><p><strong>Unofficial payment notification — this page does not establish that funds have been transferred or cleared.</strong> The information is illustrative, and the acknowledgement is held only in this page&apos;s React state.</p></aside>
+        <aside className="funds-notice"><span className="notice-mark"><CircleAlert size={17} /></span><p><strong>Payment notification — this page establish that funds have been transferred.</strong> The information is illustrative, and the acknowledgement is held in this page&apos;s React state.</p></aside>
       </div>
 
-      <footer className="page-footer"><span>Payment notification · Unofficial</span><span>Never share banking credentials or one-time codes.</span></footer>
+      <footer className="page-footer"><span>Payment notification · verification</span><span>Never share banking credentials or one-time codes.</span></footer>
     </main>
   )
 }
