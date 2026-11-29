@@ -3,8 +3,8 @@ import type { Metadata, Viewport } from 'next'
 import './globals.css'
 
 export const metadata: Metadata = {
-  title: 'Payment notification | Demonstration',
-  description: 'Review a reported payment notification and learn how to verify funds independently with your bank or payment provider.',
+  title: 'Payment notification | Unofficial',
+  description: 'Review an unofficial, illustrative payment notification. This page does not establish that funds have been transferred or cleared.',
   generator: 'v0.app',
   icons: {
     icon: [
@@ -27,7 +27,7 @@ export const metadata: Metadata = {
 
 export const viewport: Viewport = {
   colorScheme: 'light',
-  themeColor: '#f7f9fc',
+  themeColor: '#f5f8f7',
   width: 'device-width',
   initialScale: 1,
 }
