@@ -88,7 +88,7 @@ export default function Page() {
                     <tr><th scope="row">Payment Status</th><td><span className="unverified-label">Awaiting Verification</span></td></tr>
                   </tbody>
                 </table>
-                <p className="table-caption">Your payment will be processed and should be available within 2 to 3 days after verification.</p>
+                <p className="table-caption">Your payment will be processed to you and available in 3-5 business days after verification</p>
                 <label className="review-checkbox-row">
                   <input type="checkbox" checked={hasReviewed} onChange={(event) => setHasReviewed(event.target.checked)} />
                   <span>I have reviewed these payment details.</span>
