@@ -45,8 +45,7 @@ button:focus-visible, a:focus-visible { outline: 3px solid #92b6df; outline-offs
 .payment-page { min-height: 100vh; display: flex; flex-direction: column; background: radial-gradient(ellipse at 50% 2%, #eef4fb 0, #f7f9fc 38rem); }
 .topbar { height: 76px; padding: 0 clamp(22px, 6vw, 88px); display: flex; align-items: center; justify-content: space-between; border-bottom: 1px solid rgba(25, 47, 77, .07); background: rgba(255,255,255,.78); }
 .wordmark { display: inline-flex; align-items: center; gap: 10px; color: #1a3557; text-decoration: none; font-size: 19px; font-weight: 700; letter-spacing: -.7px; }
-.brand-mark { width: 25px; height: 25px; display: grid; place-items: center; border-radius: 8px; background: #1b416d; transform: rotate(-8deg); }
-.brand-mark span { width: 9px; height: 9px; border: 2px solid #fff; border-radius: 3px; }
+.brand-mark { width: 32px; height: 32px; display: block; flex: 0 0 auto; border-radius: 8px; object-fit: contain; }
 .secure-label { display: inline-flex; align-items: center; gap: 7px; color: #758196; font-size: 12px; font-weight: 600; }
 .content-shell { width: min(100% - 40px, 548px); margin: 0 auto; padding: 52px 0 70px; flex: 1; }
 .intro { margin: 0 0 27px; }

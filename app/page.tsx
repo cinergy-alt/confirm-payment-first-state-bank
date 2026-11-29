@@ -24,7 +24,7 @@ export default function Page() {
     <main className="payment-page">
       <header className="topbar">
         <a className="wordmark" href="#top" aria-label="Payment notification">
-          <span className="brand-mark" aria-hidden="true"><span /></span>
+          <img className="brand-mark" src="/payment-notice-mark.svg" alt="" aria-hidden="true" />
           <span>Payment notice</span>
         </a>
         <div className="notice-label"><CircleAlert size={15} strokeWidth={1.8} /> Illustrative · Unverified</div>
