@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" role="img" aria-label="Payment notice mark">
+  <rect width="160" height="160" rx="38" fill="#173b5e"/>
+  <path d="M47 35h48l20 20v69H47z" fill="#fff"/>
+  <path d="M95 35v22h20" fill="none" stroke="#dfeae4" stroke-width="7" stroke-linejoin="round"/>
+  <path d="M61 76h40M61 92h40" fill="none" stroke="#7890a2" stroke-width="7" stroke-linecap="round"/>
+  <path d="M61 108h23" fill="none" stroke="#4a8a60" stroke-width="8" stroke-linecap="round"/>
+</svg>

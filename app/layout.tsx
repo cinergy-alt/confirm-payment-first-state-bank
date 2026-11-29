@@ -3,31 +3,38 @@ import type { Metadata, Viewport } from 'next'
 import './globals.css'
 
 export const metadata: Metadata = {
-  title: 'Payment notification | Demonstration',
-  description: 'Review a reported payment notification and learn how to verify funds independently with your bank or payment provider.',
-  generator: 'v0.app',
+  metadataBase: new URL(process.env.VERCEL_URL ? `https://${process.env.VERCEL_URL}` : 'http://localhost:3000'),
+  title: 'Payment notification | Unofficial',
+  description: 'Review an unofficial, illustrative payment notification. This page does not establish that funds have been transferred or cleared.',
   icons: {
-    icon: [
+    icon: '/payment-notice-mark.svg',
+    apple: '/apple-icon.png',
+  },
+  openGraph: {
+    title: 'Payment notification | Unofficial',
+    description: 'Unofficial payment notification — this page does not establish that funds have been transferred or cleared.',
+    siteName: 'Payment Notice',
+    type: 'website',
+    images: [
       {
-        url: '/icon-light-32x32.png',
-        media: '(prefers-color-scheme: light)',
-      },
-      {
-        url: '/icon-dark-32x32.png',
-        media: '(prefers-color-scheme: dark)',
-      },
-      {
-        url: '/icon.svg',
-        type: 'image/svg+xml',
+        url: '/opengraph-image',
+        width: 1200,
+        height: 630,
+        alt: 'Unofficial payment notification. This page does not establish that funds have been transferred or cleared.',
       },
     ],
-    apple: '/apple-icon.png',
+  },
+  twitter: {
+    card: 'summary_large_image',
+    title: 'Payment notification | Unofficial',
+    description: 'This unofficial page does not establish that funds have been transferred or cleared.',
+    images: ['/opengraph-image'],
   },
 }
 
 export const viewport: Viewport = {
   colorScheme: 'light',
-  themeColor: '#f7f9fc',
+  themeColor: '#f5f8f7',
   width: 'device-width',
   initialScale: 1,
 }
