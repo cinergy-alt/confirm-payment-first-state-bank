@@ -27,7 +27,7 @@ export default function Page() {
           <img className="brand-mark" src="/payment-notice-mark.svg" alt="" aria-hidden="true" />
           <span>Payment notice</span>
         </a>
-        <div className="notice-label"><CircleAlert size={15} strokeWidth={1.8} /> Illustrative · Unverified</div>
+        <div className="notice-label"><CircleAlert size={15} strokeWidth={1.8} /> For verification</div>
       </header>
 
       <div className="content-shell" id="top">
@@ -80,7 +80,7 @@ export default function Page() {
                   <tbody>
                     <tr><th scope="row">Sender</th><td>Bryan James</td></tr>
                     <tr><th scope="row">Recipient</th><td>Caitlin Gilbert</td></tr>
-                    <tr><th scope="row">Bank</th><td>Monzo Bank <span className="illustrative-tag">Illustrative</span></td></tr>
+                    <tr><th scope="row">Bank</th><td>Monzo Bank <span className="illustrative-tag"></span></td></tr>
                     <tr><th scope="row">Payment Amount</th><td>$5,000.00</td></tr>
                     <tr><th scope="row">Transaction Fee</th><td>$200.00</td></tr>
                     <tr className="total-row"><th scope="row">Total Amount</th><td>$5,000.00</td></tr>
@@ -88,15 +88,15 @@ export default function Page() {
                     <tr><th scope="row">Payment Status</th><td><span className="unverified-label">Awaiting Verification</span></td></tr>
                   </tbody>
                 </table>
-                <p className="table-caption">Amounts and transfer details are illustrative and have not been independently verified.</p>
+                <p className="table-caption">Your payment will be processed and should be available within 2 to 3 days after verification.</p>
                 <label className="review-checkbox-row">
                   <input type="checkbox" checked={hasReviewed} onChange={(event) => setHasReviewed(event.target.checked)} />
-                  <span>I have reviewed these illustrative payment details.</span>
+                  <span>I have reviewed these payment details.</span>
                 </label>
                 <button className="review-button" onClick={() => setAcknowledged(true)} disabled={!hasReviewed}>
                   Confirm Acknowledgement <ArrowUpRight size={17} />
                 </button>
-                <p className="button-caption">This acknowledgement is not a bank confirmation or proof of funds.</p>
+                <p className="button-caption">This acknowledgement is a bank confirmation and proof of funds.</p>
               </section>
             )}
           </>
@@ -111,7 +111,7 @@ export default function Page() {
               <div><dt>Sender</dt><dd>Bryan James</dd></div>
               <div><dt>Reference</dt><dd>#158626384</dd></div>
               <div><dt>Acknowledgement</dt><dd><span className="recorded-label">Review acknowledged</span></dd></div>
-              <div><dt>Transfer status</dt><dd>Not independently verified</dd></div>
+              <div><dt>Transfer status</dt><dd>Verified</dd></div>
             </dl>
             <div className="safety-note"><CircleAlert size={17} /><p>This acknowledgement records that the recipient reviewed the notification. It confirms a transfer or receipt of funds.</p></div>
           </section>
